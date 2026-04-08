@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Практикалық жұмыс 7 — Сұлулық салоны</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f3f3f3;
+            color: #333;
+            padding: 30px;
+        }
+
+        .page-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .figma-page {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .frame {
+            background: #ffffff;
+            border: 2px solid #cfcfcf;
+            padding: 25px;
+        }
+
+        .frame-title {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #222;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .box {
+            background: #ececec;
+            border: 1px solid #bdbdbd;
+            padding: 18px;
+            min-height: 120px;
+        }
+
+        .box h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #111;
+        }
+
+        .box p,
+        .box li {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .persona-card {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 20px;
+            align-items: stretch;
+        }
+
+        .photo-placeholder {
+            background: #d9d9d9;
+            border: 2px dashed #999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 260px;
+            font-size: 18px;
+            color: #666;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .persona-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .flow-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .flow-step {
+            width: 170px;
+            min-height: 90px;
+            background: #e0e0e0;
+            border: 2px solid #b5b5b5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 15px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .arrow {
+            font-size: 28px;
+            color: #777;
+            font-weight: bold;
+        }
+
+        .note {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+        }
+
+        @media (max-width: 900px) {
+
+            .project-grid,
+            .persona-card,
+            .persona-info {
+                grid-template-columns: 1fr;
+            }
+
+            .flow-wrapper {
+                flex-direction: column;
+            }
+
+            .arrow {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-title">01_Жоба_басталуы — Сұлулық салоны</div>
+
+    <div class="figma-page">
+
+        <!-- 1. Жоба сипаттамасы -->
+        <div class="frame">
+            <div class="frame-title">Жоба сипаттамасы</div>
+
+            <div class="project-grid">
+                <div class="box">
+                    <h3>Жоба атауы</h3>
+                    <p><strong>BeautyTime</strong></p>
+                </div>
+
+                <div class="box">
+                    <h3>Мәселе</h3>
+                    <p>
+                        Көптеген клиенттер сұлулық салонына жазылу кезінде бос уақытты,
+                        қызмет түрлерін және шеберлерді тез таба алмайды. Жазылу процесі
+                        кейде ыңғайсыз және ұзақ болуы мүмкін.
+                    </p>
+                </div>
+
+                <div class="box">
+                    <h3>Мақсатты аудитория</h3>
+                    <p>
+                        18–35 жас аралығындағы қыз-келіншектер, студенттер, кеңсе қызметкерлері
+                        және сұлулық қызметтерін жиі пайдаланатын адамдар.
+                    </p>
+                </div>
+
+                <div class="box">
+                    <h3>Пайдаланушының негізгі мақсаты</h3>
+                    <p>
+                        Қажетті қызметті таңдап, шеберді қарап, бос уақытқа онлайн жазылу.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Пайдаланушы персонасы -->
+        <div class="frame">
+            <div class="frame-title">Пайдаланушы персонасы</div>
+
+            <div class="persona-card">
+                <div class="photo-placeholder">
+                    Фото орны
+                    <br />
+                    (персонаға арналған заглушка)
+                </div>
+
+                <div class="persona-info">
+                    <div class="box">
+                        <h3>Аты, жасы, рөлі</h3>
+                        <p><strong>Аяулым, 21 жас</strong></p>
+                        <p>Студент / Жас клиент</p>
+                    </div>
+
+                    <div class="box">
+                        <h3>Құрылғысы</h3>
+                        <p>Мобильді қосымша</p>
+                        <p>Сайт</p>
+                    </div>
+
+                    <div class="box">
+                        <h3>Мақсаттары</h3>
+                        <ul>
+                            <li>Маникюр немесе шаш қызметіне тез жазылу</li>
+                            <li>Өзіне ыңғайлы уақыт пен шеберді таңдау</li>
+                        </ul>
+                    </div>
+
+                    <div class="box">
+                        <h3>Қиындықтары / проблемалары</h3>
+                        <ul>
+                            <li>Қай уақытта бос орын бар екенін білу қиын</li>
+                            <li>Қызметтер мен бағаларды салыстыруға уақыт кетеді</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Пайдаланушы сценарийі -->
+        <div class="frame">
+            <div class="frame-title">Пайдаланушы сценарийі (User Flow)</div>
+
+            <div class="flow-wrapper">
+                <div class="flow-step">Қосымшаны ашу</div>
+                <div class="arrow">→</div>
+
+                <div class="flow-step">Басты экран</div>
+                <div class="arrow">→</div>
+
+                <div class="flow-step">Қызметтер тізімі</div>
+                <div class="arrow">→</div>
+
+                <div class="flow-step">Қызметті таңдау</div>
+                <div class="arrow">→</div>
+
+                <div class="flow-step">Шеберді таңдау</div>
+                <div class="arrow">→</div>
+
+                <div class="flow-step">Уақытты таңдау</div>
+                <div class="arrow">→</div>
+
+                <div class="flow-step">Жазылуды растау</div>
+                <div class="arrow">→</div>
+
+                <div class="flow-step">Нәтиже экраны</div>
+            </div>
+
+            <div class="note">
+                Негізгі сценарий: пайдаланушы сұлулық салоны қызметін таңдап, онлайн жазылады.
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
